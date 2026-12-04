@@ -3,7 +3,7 @@ name = "xmip-core-authorize-artifact"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-authorize-artifact"
+repository = "https://github.com/xmip-io/xmip-core-authorize-artifact"
 description = "Artifact authorization: what this identity may do to this named artifact — post into a Receive Location, run in a Process, be presented through a Send Location — from a list of grants; a transport-layer policy. A xmip-core-authorize technology."
 publish.workspace = true
 
