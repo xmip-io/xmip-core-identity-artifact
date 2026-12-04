@@ -111,11 +111,12 @@ mod tests {
     use authorize::Action;
     use authorize::subject::Subject;
     use context::{Alignment, AuthenticatedIdentity, Verified};
-    use xcore::{Established, PartyId, mechanism};
+    use xcore::mechanism::stand_in;
+    use xcore::{Established, PartyId};
 
     fn party_x(party: Option<PartyId>) -> IdentityFacts {
         let identity = AuthenticatedIdentity::new(
-            mechanism::mutual_tls(),
+            stand_in::mutual_tls(),
             "CN=party-x.example",
             Established::Passed,
             Verified::Proven,
