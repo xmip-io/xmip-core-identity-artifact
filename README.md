@@ -1,6 +1,6 @@
 # xmip-core-authorize-artifact
 
-Artifact authorization: what this identity may do to this named artifact — post into a Receive Location, run in a Process, be presented through a Send Location — from a list of grants; a transport-layer policy. A technology of [xmip-core-authorize](https://github.com/xmip-io/xmip-core-authorize).
+Artifact authorization: what this identity may do to this named artifact — post into a Receive Location, run in a Work Process, be presented through a Send Location — from a list of grants; a transport-layer policy. A technology of [xmip-core-authorize](https://github.com/xmip-io/xmip-core-authorize).
 
 ## Verification
 
