@@ -83,10 +83,10 @@ impl Authorizer for Artifact {
             return Some(Decision::Allowed);
         }
 
-        let may: Vec<String> = named
+        let may: Vec<&str> = named
             .iter()
             .filter(|grant| grant.subject.matches(who))
-            .flat_map(|grant| grant.actions.iter().map(ToString::to_string))
+            .flat_map(|grant| grant.actions.iter().map(|action| action.word()))
             .collect();
 
         let reason = if may.is_empty() {
