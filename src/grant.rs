@@ -19,11 +19,6 @@ impl Pattern {
     pub fn matches(&self, name: &str) -> bool {
         authorize::pattern::matches(&self.0, name)
     }
-
-    #[must_use]
-    pub fn as_str(&self) -> &str {
-        &self.0
-    }
 }
 
 /// What one subject may do to one artifact.
