@@ -1,11 +1,11 @@
 //! A grant: one subject, one artifact or prefix, the actions it may take there.
 
-use authorize::Action;
-use authorize::subject::Subject;
 use context::AuthenticatedIdentity;
+use identity::authorize::Action;
+use identity::authorize::subject::Subject;
 
 /// An artifact's name as a pattern in the gate's one language
-/// (`authorize::pattern`): `*` stands for any run of characters.
+/// (`identity::authorize::pattern`): `*` stands for any run of characters.
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Pattern(String);
 
@@ -17,7 +17,7 @@ impl Pattern {
 
     #[must_use]
     pub fn matches(&self, name: &str) -> bool {
-        authorize::pattern::matches(&self.0, name)
+        identity::authorize::pattern::matches(&self.0, name)
     }
 }
 

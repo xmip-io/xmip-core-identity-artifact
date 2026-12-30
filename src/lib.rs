@@ -1,6 +1,6 @@
 #![forbid(unsafe_code)]
 
-//! Artifact authorization — a technology of `xmip-core-authorize`.
+//! Artifact authorization — a technology of `xmip-core-identity`.
 //!
 //! One policy: what this identity may do to this named artifact. The artifact
 //! is what the Attempt names — a Receive Location, a Work Process, a Send
@@ -24,9 +24,9 @@
 
 pub mod grant;
 
-use authorize::{Attempt, Authorizer, Decision};
 use context::IdentityFacts;
 pub use grant::{Grant, Pattern};
+use identity::authorize::{Attempt, Authorizer, Decision};
 use xcore::Layer;
 
 /// The manifest leaf, and what a denial says it was denied by.
@@ -108,9 +108,9 @@ impl Authorizer for Artifact {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use authorize::Action;
-    use authorize::subject::Subject;
     use context::{Alignment, AuthenticatedIdentity, Verified};
+    use identity::authorize::Action;
+    use identity::authorize::subject::Subject;
     use xcore::mechanism::stand_in;
     use xcore::{Established, PartyId};
 
